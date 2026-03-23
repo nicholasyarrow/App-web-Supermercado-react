@@ -1,0 +1,12 @@
+.precio-lista{
+    margin-left: 5px;
+    color: rgb(88, 88, 88);
+    font-size: 0.9em;
+    text-decoration: line-through;
+}
+.btnCarrito{
+    font-size: 20px;
+}
+.btnCarrito:hover{
+    color: red;
+}

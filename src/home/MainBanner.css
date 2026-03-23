@@ -1,0 +1,28 @@
+#carouselExampleCaptions{
+    margin-top: 10px;
+}
+.slide1{
+    color: black;
+    text-align: left;
+    padding-right: 600px; 
+    padding-bottom: 250px;
+}
+.slide2{
+    color: black;
+    text-align: left;
+    padding-right: 600px; 
+    padding-bottom: 200px;
+}
+
+button{
+    margin-right: 5px;
+}
+p{
+    font-size: 18px;
+}
+h1{
+    font-size: 35px;
+}
+#carouselExampleCaptions{
+    margin-bottom: -50px;
+}
